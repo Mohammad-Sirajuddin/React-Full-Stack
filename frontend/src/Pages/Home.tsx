@@ -1,17 +1,19 @@
 import { useEffect, useState } from "react";
 import { AddParts, getParts } from "../services/parts";
 import { type CadPart } from "../../../backend/src/models/cadParts";
-import { Container } from "@mui/material";
-import { Box } from "@mui/material";
-import { TextField } from "@mui/material";
-import { Button } from "@mui/material";
-import { Paper } from "@mui/material";
-import { Table } from "@mui/material";
-import { TableBody } from "@mui/material";
-import { TableCell } from "@mui/material";
-import { TableHead } from "@mui/material";
-import { TableRow } from "@mui/material";
-import { Typography } from "@mui/material";
+import {
+  Container,
+  Box,
+  TextField,
+  Button,
+  Paper,
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableRow,
+  Typography,
+} from "@mui/material";
 
 export function HomePage() {
   const [name, setName] = useState("");
